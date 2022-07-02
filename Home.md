@@ -1,4 +1,4 @@
-Documentation to help you download, run, and understand what Vinceredoes and how to edit the config to suit your needs.
+Documentation to help you download, run, and understand what Vincere does and how to edit the config to suit your needs.
 
 ### Step-by-Step Guide:
 1. [Launch Options](https://github.com/dizzyf00d/Vincere/wiki/Launch-Options)
