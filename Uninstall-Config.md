@@ -1,0 +1,1 @@
+Uninstalling the config can be done by simply deleting both the Vincere folder and autoexec.cfg found in the `csgo\cfg` folder.
