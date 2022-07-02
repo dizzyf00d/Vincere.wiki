@@ -4,9 +4,8 @@ Documentation to help you download, run, and understand what Vincere does and ho
 1. [Launch Options](https://github.com/dizzyf00d/Vincere/wiki/Launch-Options)
 2. [Install Config](https://github.com/dizzyf00d/Vincere/wiki/Install-Config)
 3. [Config Features](https://github.com/dizzyf00d/Vincere/wiki/Config-Features)
-4. [Config Settings](https://github.com/dizzyf00d/Vincere/wiki/Config-Settings)
-5. [Config Binds](https://github.com/dizzyf00d/Vincere/wiki/Binds)
-6. [Uninstall Config](https://github.com/dizzyf00d/Vincere/wiki/Uninstall-Config)
+4. [Config Binds](https://github.com/dizzyf00d/Vincere/wiki/Binds)
+5. [Uninstall Config](https://github.com/dizzyf00d/Vincere/wiki/Uninstall-Config)
 
 * [Things To-Do](https://github.com/dizzyf00d/Vincere/wiki/Things-To-Do)
 * [Credits](https://github.com/dizzyf00d/Vincere/wiki/Credits)
