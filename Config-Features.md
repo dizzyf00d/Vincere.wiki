@@ -1,4 +1,4 @@
-This documentation goes over what the config can do and how the user can edit it to their needs. Below is a list of both config features that all classes will use as well as individual class-specific features.
+This documentation goes over what the config can do and how the user can edit it to their needs.
 * **Netgraph:** Provides you with info such as latency (ping in ms), server speeds, fps, interpolation and tickrate when you have pressed the `TAB` key.
 * **Mute Game Sound Key:** Mutes the in-game volume by pressing `F4`.
 * **Mute Voice Chat:** Toggles voice chat on/off (default key: `F6`).
