@@ -7,5 +7,4 @@ Documentation to help you download, run, and understand what Vincere does and ho
 4. [Config Binds](https://github.com/dizzyf00d/Vincere/wiki/Binds)
 5. [Uninstall Config](https://github.com/dizzyf00d/Vincere/wiki/Uninstall-Config)
 
-* [Things To-Do](https://github.com/dizzyf00d/Vincere/wiki/Things-To-Do)
 * [Credits](https://github.com/dizzyf00d/Vincere/wiki/Credits)
