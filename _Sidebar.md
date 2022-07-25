@@ -5,5 +5,4 @@
 * [Config Settings](https://github.com/dizzyf00d/Vincere/wiki/Config-Settings)
 * [Config Binds](https://github.com/dizzyf00d/Vincere/wiki/Binds)
 * [Uninstall Config](https://github.com/dizzyf00d/Vincere/wiki/Uninstall-Config)
-* [Things To-Do](https://github.com/dizzyf00d/Vincere/wiki/Things-To-Do)
 * [Credits](https://github.com/dizzyf00d/Vincere/wiki/Credits)
